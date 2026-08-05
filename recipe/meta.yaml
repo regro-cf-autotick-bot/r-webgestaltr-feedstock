@@ -1,4 +1,4 @@
-{% set version = "0.4.6" %}
+{% set version = "1.0.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,10 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/WebGestaltR_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/WebGestaltR/WebGestaltR_{{ version }}.tar.gz
-  sha256: bc7fe30fe44f1aaf84e5963988f33490864e3a1c662f52bb4f764855136f8af7
+  sha256: 2ebafe1dbdf5ff0090179601efad69f55c548ec9ebecd56a3c7b7d9e792a8dd3
 
 build:
-  number: 3
+  number: 0
   rpaths:
     - lib/R/lib/
     - lib/
@@ -69,8 +69,8 @@ test:
 about:
   home: https://github.com/bzhanglab/WebGestaltR
   license: LGPL-3.0-only
-  summary: The web version WebGestalt <http://www.webgestalt.org> supports 12 organisms, 354 gene identifiers and 321,251 function categories. Users can upload the data and functional categories with their own gene identifiers. In addition to the Over-Representation Analysis, WebGestalt also supports Gene Set Enrichment
-    Analysis and Network Topology Analysis. The user-friendly output report allows interactive and efficient exploration of enrichment results. The WebGestaltR package not only supports all above functions but also can be integrated into other pipeline or simultaneously analyze multiple gene lists.
+  summary: The web version WebGestalt <http://www.webgestalt.org> supports 12 organisms, 354 gene identifiers and 321,251 function categories. Users can upload the data and functional categories with their own gene identifiers. In addition to the Over-Representation Analysis, WebGestalt also supports Gene Set 
+    Enrichment Analysis and Network Topology Analysis. The user-friendly output report allows interactive and efficient exploration of enrichment results. The WebGestaltR package not only supports all above functions but also can be integrated into other pipeline or simultaneously analyze multiple gene lists.
   license_family: LGPL
   license_file:
     - {{ environ["PREFIX"] }}/lib/R/share/licenses/LGPL-3
